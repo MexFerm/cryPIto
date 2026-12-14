@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cryPIto | Sign Up</title>
+    <link rel="stylesheet" href="CSS/Register.css">
+</head>
+<body>
+    <nav class="navbar"> 
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <div class="logo-icon"><img src="Asset/cryPIto.png" alt="" width="32px" height="32px"></div>
+                <span><a href="Home.html">cryPIto</a></span>
+            </div>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="Benefits.html">Benefits</a></li>
+                <li><a href="Learn.html">Learn</a></li>
+                <li><a href="Cryptocurrencies.html">Cryptocurrencies</a></li>
+                <li><a href="Register.html" class="register-btn">Sign Up</a></li>
+            </ul>
+        </div>     
+    </nav>
+
+    <section class="register-section">
+        <div class="form-container">
+            <h2>Sign Up</h2>
+
+            <form id="registrationForm" action="" method="get">
+                <div class="input-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id ="username" name="username" placeholder="Enter your username">
+          
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email">
+          
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password" placeholder="Enter your password">
+
+          
+                </div>
+
+                <div class="input-group">
+                    <label for="confpassword">Confirm Password:</label>
+                    <input type="password" name="confpassword" id="confpassword" placeholder="Confirm your password">
+          
+                </div>
+
+                <div class="input-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" name="dob" id="dob">
+                </div>
+          
+                <div class="input-group"> 
+                    <div class="checkbox-group">
+                    <input type="checkbox" name="agreement" id="agreement">
+                <label for="agreement">I agree to the <u>terms and conditions</u></label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Subscribe to our newsletter?</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" name="newsletter" id="yes" value="yes">
+                            <label for="yes">Yes</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" name="newsletter" id="no" value="no">
+                            <label for="no">No</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="button-container">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <div class="logo-icon"><img src="Asset/cryPIto.png" alt=""></div>
+                <span>cryPIto</span>
+            </div>
+            <p>Crypto made easy and secure</p>
+            <button class="contact-btn">Contact Us</button>
+        </div>
+    </footer>
+    
+    <script src="JSS/Register.js"></script>
+    
+</body>
+</html>
